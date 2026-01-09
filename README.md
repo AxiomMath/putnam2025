@@ -49,3 +49,14 @@ Verifying B6 solution ... ✅
 
 This repository is licensed under the MIT License. See [LICENSE](LICENSE) for
 details.
+
+
+## The Team
+
+*Prover leads:* Chris Cummins, GasStationManager.
+
+*Engineering:* Dejan Grubisic, Leopold Haller, Andranik Kurghinyan, Aram Markosyan, Manooshree Patel, Gaurang Pendharkar, Vedant Rathi, Alex Schneidman, Volker Seeker, Ishan Sinha, Jimmy Xin.
+
+*Mathematics:* Evan Chen, Ben Eltschig, Kenny Lau, Ken Ono, Jujian Zhang.
+
+*Leadership:* Carina Hong, Hugh Leather, Shubho Sengupta.
